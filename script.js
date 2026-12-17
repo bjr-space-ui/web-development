@@ -34,3 +34,21 @@ if (form) {
     }
   });
 }
+
+const skills = [
+  { name: "HTML", note: "Page structure" },
+  { name: "CSS", note: "Colours and layout" },
+  { name: "JavaScript", note: "Making pages interactive" },
+  { name: "Git & GitHub", note: "Saving and sharing code" }
+];
+
+const skillsGrid = document.getElementById("skillsGrid");
+
+if (skillsGrid) {
+  skills.forEach(function (skill) {
+    const card = document.createElement("article");
+    card.className = "skill-card";
+    card.innerHTML = "<h3>" + skill.name + "</h3><p>" + skill.note + "</p>";
+    skillsGrid.appendChild(card);
+  });
+}
