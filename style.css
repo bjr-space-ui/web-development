@@ -51,7 +51,12 @@ input,textarea{
     border: 1px solid #ccc;
     border-radius: 8px;
 }
-    
+
+body.dark{
+    background: #121212;
+    color: #f1f1f1;
+}
+
 @media (max-width:700px){
     nav{
         flex-direction: column;
