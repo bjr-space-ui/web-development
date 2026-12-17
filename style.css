@@ -68,6 +68,13 @@ body.dark{
   border: 1px solid #e2e2e2;
   border-radius: 12px;
   padding: 16px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  border-color: #0f9d8a;
 }
 
 body.dark .skill-card {
@@ -75,6 +82,61 @@ body.dark .skill-card {
   border-color: #333;
 }
 
+nav a:hover {
+  color: #0f9d8a;
+}
+
+h1, h2 {
+  color: #0f9d8a;
+}
+
+button {
+  background: #0f9d8a;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.timeline {
+  list-style: none;
+  padding-left: 0;
+  margin-left: 10px;
+  border-left: 3px solid #0f9d8a;
+}
+
+.timeline li {
+  position: relative;
+  padding: 0 0 24px 28px;
+}
+
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: 4px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #0f9d8a;
+  border: 3px solid #f7f7f5;
+}
+
+body.dark .timeline li::before {
+  border-color: #121212;
+}
+
+.timeline-year {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #0f9d8a;
+  text-transform: uppercase;
+}
+
+.hobby-icon {
+  font-size: 2.5rem;
+}
 
 @media (max-width:700px){
     nav{
