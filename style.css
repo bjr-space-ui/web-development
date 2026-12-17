@@ -138,6 +138,62 @@ body.dark .timeline li::before {
   font-size: 2.5rem;
 }
 
+.intro {
+  position: fixed;
+  inset: 0;
+    background: linear-gradient(135deg, #0f9d8a, #7c3aed);
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  animation: fadeOut 0.8s ease 2s forwards;
+}
+
+.intro h1 {
+  color: white;
+  font-size: 3rem;
+  animation: popIn 0.8s ease;
+}
+
+.intro p {
+  font-size: 1.2rem;
+  opacity: 0;
+  animation: popIn 0.8s ease 0.5s forwards;
+}
+
+.loader {
+  width: 200px;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 999px;
+  margin-top: 24px;
+  overflow: hidden;
+}
+
+.loader::after {
+  content: "";
+  display: block;
+  height: 100%;
+  width: 0;
+  background: white;
+  animation: load 2s ease forwards;
+}
+
+@keyframes load {
+  to { width: 100%; }
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  to { opacity: 0; visibility: hidden; }
+}
+
 @media (max-width:700px){
     nav{
         flex-direction: column;
